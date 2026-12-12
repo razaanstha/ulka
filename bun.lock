@@ -6,7 +6,7 @@
       "name": "ulka",
       "dependencies": {
         "ai": "^7.0.116",
-        "libfx": "0.0.10",
+        "libfx": "0.0.19",
         "marked": "^18.0.14",
         "zod": "^4.6.5",
       },
@@ -32,6 +32,14 @@
     "@ai-sdk/provider": ["@ai-sdk/provider@4.0.18", "", { "dependencies": { "json-schema": "^0.4.0" } }, "sha512-+GZJIgz1jk86pwEbb3f1BD2bdoSKyWE4Jg4YUc7NMnMozbWemSKYZcw2F4nMaO5qwsL5A8RmioAKW81YktRpIQ=="],
 
     "@ai-sdk/provider-utils": ["@ai-sdk/provider-utils@5.0.49", "", { "dependencies": { "@ai-sdk/provider": "4.0.18", "@standard-schema/spec": "^1.1.0", "@workflow/serde": "4.1.0", "eventsource-parser": "^3.0.8", "undici": "^7.29.0" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-T+/H8DCvqJoCqLhltVatS7ffA779Iyk/ZZrgNXkrgv51E0n2Cd6eIdCmtwhCGIKqtbTtwCvTmQdAMv5Z8rOGHQ=="],
+
+    "@libfx/libfx-darwin-arm64": ["@libfx/libfx-darwin-arm64@0.0.19", "", { "os": "darwin", "cpu": "arm64" }, "sha512-24UeR+c3es/PZqQ+/bM80m+Vsw7GCnpo6aAF2GECAqOLGghw3wZx/pn4b1wPd2Qx4obCwJhcKtKbenwwAvpcBw=="],
+
+    "@libfx/libfx-darwin-x64": ["@libfx/libfx-darwin-x64@0.0.19", "", { "os": "darwin", "cpu": "x64" }, "sha512-B2nNLQIS6m2ed3b0UrzGBbp6mSe5+aZ7QgDstinBtzqmxFvNk40nSXRBibXiq8pbO4PwHlzCNt5BE9XKQ72baA=="],
+
+    "@libfx/libfx-linux-arm64-gnu": ["@libfx/libfx-linux-arm64-gnu@0.0.19", "", { "os": "linux", "cpu": "arm64" }, "sha512-W2r6wfA2IevMa6dv5l8F4UlLJMeRdg56EfsmYB8hOnwSvwG+irCYlZfOXJLxCmqYhVtO5oi97ETYa8EaIsMfsA=="],
+
+    "@libfx/libfx-linux-x64-gnu": ["@libfx/libfx-linux-x64-gnu@0.0.19", "", { "os": "linux", "cpu": "x64" }, "sha512-Dr54s2vn4u+MOWm5UW1MkVyoIM56z4K1V6eFyEsnJ4GR8JaUwWpBGJJ3496Q3jG/VEXZ1MRGFgBzbAN07JfLdQ=="],
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
@@ -65,7 +73,7 @@
 
     "json-schema": ["json-schema@0.4.0", "", {}, "sha512-es94M3nTIfsEPisRafak+HDLfHXnKBhV3vU5eqPcS3flIWqcxJWgXHXiey3YrpaNsanY5ei1VoYEbOzijuq9BA=="],
 
-    "libfx": ["libfx@0.0.10", "", {}, "sha512-rkslSgwmmeTghQkJYYeFBIn6VRnSMZsPC6eNB86PVtkzOLLjYAr9KY3xBAq8aUdr0YcD2SgLqOojpH3vLC4xtw=="],
+    "libfx": ["libfx@0.0.19", "", { "optionalDependencies": { "@libfx/libfx-darwin-arm64": "0.0.19", "@libfx/libfx-darwin-x64": "0.0.19", "@libfx/libfx-linux-arm64-gnu": "0.0.19", "@libfx/libfx-linux-x64-gnu": "0.0.19" } }, "sha512-JXu/etYcu9sdMf4qU40RTjE/j+GW1ilmHJk++bDwcg9Q5KTOHavifDwu+zhi8/4MqpJdZ782tHrX9jKVGdGDoA=="],
 
     "marked": ["marked@18.0.14", "", { "bin": { "marked": "bin/marked.js" } }, "sha512-mBHK6FBHuBAlhgRe88w9F0O1AbwwXJUcQibUbC/QcdTbVGAD7aWza+xt3N6oT/jCZx3/OMeS+8rnuiHZcQ9s7A=="],
 
